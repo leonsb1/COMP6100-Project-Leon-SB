@@ -1,0 +1,5 @@
+"Predicted","Actual","Freq"
+"FALSE","FALSE",1521
+"TRUE","FALSE",43
+"FALSE","TRUE",167
+"TRUE","TRUE",120
